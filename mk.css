@@ -75,7 +75,7 @@ input::placeholder{color:#777}
 .logo img.mk-logo{width:116px;height:48px;object-fit:contain;object-position:left center;display:block}.logo small{margin-top:4px}
 .hero-panel{background:linear-gradient(115deg,#111 0%,#202020 42%,#5b4500 72%,#ffcc00 100%);border-color:#e1c34d}
 .hero .hero-art .hero-iphone{clip-path:none;aspect-ratio:355/970;width:auto;height:100%;object-fit:contain;max-width:100%;filter:drop-shadow(12px 22px 15px #0006);animation:iphone-float 5.5s ease-in-out infinite;justify-self:center}
-.services-section .service-product,.services-section .service-image > img{filter:hue-rotate(210deg) saturate(1.35)}
+.services-section .service-product,.services-section .service-image > img{filter:url("#mk-yellow-product")}
 .service-grid{scrollbar-width:none!important;-ms-overflow-style:none;scrollbar-color:transparent transparent}
 .service-grid::-webkit-scrollbar{display:none!important;width:0;height:0}
 .service-controls{justify-content:center;gap:14px;margin-top:16px}
@@ -90,3 +90,9 @@ input::placeholder{color:#777}
 .service-grid .service,.service-grid .service:nth-child(3n+2){background:linear-gradient(130deg,#fff 25%,#fafafa 70%,#fffbc4 100%)}
 .logo img.mk-logo{width:145px;height:57px}
 @media(max-width:600px){.hero-panel{background:linear-gradient(135deg,#111 18%,#242424 60%,#9e9c00 100%)}.services-section{background:linear-gradient(145deg,#151515,#4d4c00)}.logo img.mk-logo{width:112px;height:44px}}
+
+/* Imagens: canais de azul convertidos diretamente para amarelo. */
+.services-section .service-product,.services-section .service-image > img{filter:url("#mk-yellow-product")!important}
+.services-section{background:linear-gradient(145deg,#151515 0%,#242424 84%,#ffda00 84%,#ffda00 100%)}
+.hero-panel{background:linear-gradient(115deg,#111 0%,#202020 62%,#ffda00 62%,#ffda00 100%)}
+@media(max-width:600px){.services-section{background:linear-gradient(145deg,#151515 0%,#242424 92%,#ffda00 92%,#ffda00 100%)}.hero-panel{background:linear-gradient(135deg,#111 18%,#242424 74%,#ffda00 74%,#ffda00 100%)}}
