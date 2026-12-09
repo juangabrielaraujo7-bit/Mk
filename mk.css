@@ -8,7 +8,7 @@ body{background:#fff;color:var(--ink)}
 .logo small{font-size:8px;letter-spacing:2.2px;color:#d1d1d1;margin-top:7px}
 .top-address,.top-address small,.top-phone small{color:#ddd}
 .top-address svg{color:var(--accent)}
-.nav-strip{border-color:#e6e6e6}.nav-strip a:hover,.social-link:hover{color:#997400}
+.nav-strip{border-color:#e6e6e6}.nav-strip a:hover,.social-link:hover{color:#ffcc00}
 .nav-contact{background:var(--accent);color:#151515}
 .showcase{background:#fff}
 .hero-panel{background:linear-gradient(115deg,#111 0%,#202020 46%,#4a3d15 72%,#ffcc00 100%);border-color:#d1b69e;box-shadow:inset 2px 2px 4px #ffffff30,0 12px 0 -5px #1e1e1e,0 20px 25px -15px #0005}
@@ -23,12 +23,12 @@ body{background:#fff;color:var(--ink)}
 .brand-rail{color:#272727}
 .button,.contact-note a.button{color:#171717;background:#ffcc00}
 .button:hover,.floating-wa:hover{background:#ffdf32}
-.eyebrow,em{color:#8b6800}
+.eyebrow,em{color:#ffcc00}
 .services-section{background:linear-gradient(145deg,#151515 0%,#292929 52%,#715500 100%)}
 .services-section .section-head,.services-section .eyebrow,.services-section h2 em,.services-section .section-head>p{color:#fff}
 .service-grid .service,.service-grid .service:nth-child(3n+2){background:linear-gradient(130deg,#fff 25%,#f8f8f8 70%,#fff4c9);border:1px solid #e5dfc5;box-shadow:inset 2px 2px 4px #fff,0 7px 0 -3px #0003,0 13px 18px -12px #0005}
-.service-grid .service-copy h3{color:#181818}.service-grid .service-copy p{color:#5b5b5b}.service-copy>span{color:#8b6800}
-.service-controls button{color:#8b6800;border-color:#e8d99e}.service-controls button:hover:not(:disabled){background:#fff6d3}
+.service-grid .service-copy h3{color:#181818}.service-grid .service-copy p{color:#5b5b5b}.service-copy>span{color:#ffcc00}
+.service-controls button{color:#ffcc00;border-color:#e8d99e}.service-controls button:hover:not(:disabled){background:#fff6d3}
 .service-grid{scrollbar-color:#ffcc00 #ffffff30}
 .brands-section,.reviews-section{background:#fff}
 .brand{background:linear-gradient(145deg,#fff 35%,#fafafa 72%,#fff4c9);border-color:#e7e1ca;box-shadow:inset 2px 2px 3px #fff,0 7px 0 -3px #e8dfb9}
@@ -37,14 +37,14 @@ body{background:#fff;color:var(--ink)}
 .guided-copy em,.guided-copy .eyebrow{color:#ffd000}
 .guided-copy>p:not(.eyebrow){color:#ddd}
 .form-card{background:#fff;border-color:#e7e1ca;box-shadow:0 11px 0 -4px #ffffff20}
-.form-symbol{background:#fff6d3;color:#856600}
+.form-symbol{background:#fff6d3;color:#ffcc00}
 input,select,.form-card input,.form-card select{border-color:#ddd;color:#202020}
 input::placeholder{color:#777}
-.reviews-summary a{color:#8b6800}
+.reviews-summary a{color:#ffcc00}
 .review-stars{color:#e6b000}
 .testimonial{border-color:#e8e8e8;background:#fafafa}
 .testimonial small{color:#686868}
-.initials{color:#856600;background:#fff1b9}
+.initials{color:#ffcc00;background:#fff1b9}
 .map{background:#fff;border-color:#e5e5e5;box-shadow:0 8px 0 -3px #eee5bf}
 .map-caption{border-top:3px solid #ffcc00}.map-caption b{color:#262626}
 .footer-grid p,.footer-bottom{color:#ccc}
@@ -69,7 +69,7 @@ input::placeholder{color:#777}
 .services-section .service-product,
 .services-section .service-image > img{filter:none}
 
-.logo{display:flex;flex-direction:column;align-items:flex-start;gap:0;width:190px}.mk-wordmark{font:italic 900 49px/.85 Arial,sans-serif;letter-spacing:-6px;color:#ffcc00;position:relative;padding-right:15px}.mk-wordmark i{position:absolute;right:4px;top:1px;font:bold 40px/1 Arial;color:#fff;transform:skew(-10deg);text-shadow:1px 1px #101010}.logo small{margin-top:8px}.hero .hero-art .hero-iphone{clip-path:polygon(0% 5%,2% 1.5%,5% .3%,12% 0%,55% 7%,60% 9%,63% 13%,64% 15%,91% 17%,96% 21%,99% 25%,100% 29%,100% 93%,98% 97%,94% 100%,8% 100%,3% 98%,0% 94%);object-fit:contain;width:auto;height:100%;aspect-ratio:480/885;filter:none;animation:iphone-float 5.5s ease-in-out infinite}.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}.benefits article{border:1px solid #e8e1c8;border-radius:28px;padding:32px;background:linear-gradient(140deg,#fff,#fff7d9)}.benefits strong{font-size:38px;color:#b58c00}.benefits p{color:#606060;margin-bottom:0}.brand-rail .rail-xiaomi{color:#151515}.hero .art-watermark{font-size:clamp(130px,18vw,260px)}@media(max-width:600px){.logo{width:125px}.mk-wordmark{font-size:39px}.mk-wordmark i{font-size:31px}.benefits{grid-template-columns:1fr}.hero .hero-art{height:355px}}
+.logo{display:flex;flex-direction:column;align-items:flex-start;gap:0;width:190px}.mk-wordmark{font:italic 900 49px/.85 Arial,sans-serif;letter-spacing:-6px;color:#ffcc00;position:relative;padding-right:15px}.mk-wordmark i{position:absolute;right:4px;top:1px;font:bold 40px/1 Arial;color:#fff;transform:skew(-10deg);text-shadow:1px 1px #101010}.logo small{margin-top:8px}.hero .hero-art .hero-iphone{clip-path:polygon(0% 5%,2% 1.5%,5% .3%,12% 0%,55% 7%,60% 9%,63% 13%,64% 15%,91% 17%,96% 21%,99% 25%,100% 29%,100% 93%,98% 97%,94% 100%,8% 100%,3% 98%,0% 94%);object-fit:contain;width:auto;height:100%;aspect-ratio:480/885;filter:none;animation:iphone-float 5.5s ease-in-out infinite}.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}.benefits article{border:1px solid #e8e1c8;border-radius:28px;padding:32px;background:linear-gradient(140deg,#fff,#fff7d9)}.benefits strong{font-size:38px;color:#ffcc00}.benefits p{color:#606060;margin-bottom:0}.brand-rail .rail-xiaomi{color:#151515}.hero .art-watermark{font-size:clamp(130px,18vw,260px)}@media(max-width:600px){.logo{width:125px}.mk-wordmark{font-size:39px}.mk-wordmark i{font-size:31px}.benefits{grid-template-columns:1fr}.hero .hero-art{height:355px}}
 .hero .hero-art .hero-iphone{max-height:100%;min-height:0}.actions .button:focus-visible{outline-color:white}.nav-strip .nav-contact:hover{color:#151515;background:#ffdf32}.hero .hero-art .art-watermark{pointer-events:none}
 /* Identidade MK: amarelo vivo, monograma vetorial e imagem recortada. */
 .logo img.mk-logo{width:116px;height:48px;object-fit:contain;object-position:left center;display:block}.logo small{margin-top:4px}
@@ -96,3 +96,7 @@ input::placeholder{color:#777}
 .services-section{background:linear-gradient(145deg,#151515 0%,#242424 84%,#ffda00 84%,#ffda00 100%)}
 .hero-panel{background:linear-gradient(115deg,#111 0%,#202020 62%,#ffda00 62%,#ffda00 100%)}
 @media(max-width:600px){.services-section{background:linear-gradient(145deg,#151515 0%,#242424 92%,#ffda00 92%,#ffda00 100%)}.hero-panel{background:linear-gradient(135deg,#111 18%,#242424 74%,#ffda00 74%,#ffda00 100%)}}
+
+/* Amarelo vivo nos destaques da MK. */
+.eyebrow,em,.location-section h2 em,.location-section .eyebrow,.guided-copy em,.guided-copy .eyebrow,.service-copy>span{color:#ffcc00}
+.services-section .eyebrow,.services-section h2 em{color:#ffcc00}
